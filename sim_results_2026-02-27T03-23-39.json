@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "totalRounds": 0,
+    "bets": 0,
+    "wins": 0,
+    "losses": 0,
+    "skipped": 0,
+    "winRate": "0.0%",
+    "totalPnl": 0,
+    "avgPnlPerRound": 0,
+    "bestRound": 0,
+    "worstRound": 0,
+    "maxDrawdown": 0,
+    "longestLossStreak": 0,
+    "pending": 1
+  },
+  "rounds": [
+    {
+      "roundId": 1,
+      "timestamp": "2026-02-27T03:23:45.367Z",
+      "market": "Bitcoin Up or Down - February 28, 10AM ET",
+      "endDate": "2026-02-28T16:00:00Z",
+      "sideTaken": "YES",
+      "entryPrice": 0.515,
+      "betSize": 5,
+      "confidence": 0,
+      "btcPriceAtEntry": 67141.5,
+      "btcPriceAtResolve": null,
+      "btcReturn": null,
+      "bookAtEntry": {
+        "bid": 0.49,
+        "ask": 0.51,
+        "mid": 0.5,
+        "spread": 0.02
+      },
+      "pFairAtEntry": 0.5,
+      "winningOutcome": null,
+      "result": "PENDING",
+      "pnl": 0,
+      "fee": 0,
+      "runningPnl": 0
+    }
+  ]
+}
